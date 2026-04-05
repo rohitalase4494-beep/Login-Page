@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="full-page">
+        <div class="navigation-bar">
+            <div class="logo">
+                <a href='formvalidation.html'>Spark
+                    coading</a>
+            </div>
+            <nav>
+                <ul id='Menuitems'>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Photos</a></li>
+                    <li><a href="#">Services</a></li>
+                    <li><a href="#">Contact</a></li>
+                    <li><button class='loginbtn' onclick="document.getElementById('login-form').style.display='block'"
+                            style="width:auto;">Login</button></li>
+                </ul>
+            </nav>
+        </div>
+        <div id="login-form" class="login-page">
+            <div class="form-box">
+                <div class="form">
+                    <form class="login-form">
+                        <center><h1 class="main-heading">Login-form</h1></center>
+                        <input type="text" placeholder="user name"/>
+                        <input type="password" placeholder="password"/>
+                        <button>LOGIN</button>
+                        <p class="asking">Not Registerd?<a href="#">Register</a></p>
+                    </form>
+                    <form class="register-form">
+                     <center><h1 class="main-heading">Register-form</h1></center>
+                     <input type="text" placeholder="user name"/>
+                     <input type="text" placeholder="email-id"/>
+                     <input type="password" placeholder="password"/>
+                     <button>Register</button>
+                     <p class="askings">Already registerd<a href="#">Login</a></p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
